@@ -1,0 +1,10 @@
+{
+    "name": "audio-service",
+    "version": "1.0.0",
+    "description": "gRPC Audio Service",
+    "main": "server.js",
+    "dependencies": {
+        "@grpc/grpc-js": "^1.9.0",
+        "@grpc/proto-loader": "^0.7.8"
+    }
+}
